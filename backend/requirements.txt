@@ -4,3 +4,4 @@ pydantic
 pymupdf
 scikit-learn
 sqlalchemy
+python-multipart
